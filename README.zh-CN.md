@@ -8,27 +8,23 @@
 
 也可以先看[经典阅读导读](https://chinesestudyorg.github.io/zh/)，或参考[精选原典与字词工具](https://github.com/chinesestudyorg/awesome-chinese-classics/blob/main/README.zh-CN.md)；[一周阅读练习](guides/one-week-reading-plan.md)提供每天可以完成的小任务。
 
-## 从哪本书开始
+## 按兴趣查找 43 部典籍
 
-| 典籍 | 可以怎样读 |
-| --- | --- |
-| [唐诗三百首](https://chinesestudy.org/zh-hans/books/tangshi-sanbai/) | 先选一首诗，辨认其中的景物、人物和情绪变化。 |
-| [道德经](https://chinesestudy.org/zh-hans/books/dao-de-jing/) | 一次读一章，留意关键词和前后句的关系。 |
-| [论语](https://chinesestudy.org/zh-hans/books/lunyu/) | 从一段对话入手，理解谁在说话、回应什么问题。 |
-| [孟子](https://chinesestudy.org/zh-hans/books/mengzi/) | 先读《梁惠王》，分清提问、比喻与推论，理解仁政讨论的具体语境。 |
-| [庄子](https://chinesestudy.org/zh-hans/books/zhuangzi/) | 从内篇的一则寓言入手，留意叙述者、人物和视角变化。 |
-| [三字经](https://chinesestudy.org/zh-hans/books/san-zi-jing/) | 借助三字一句的节奏，了解传统启蒙文本。 |
-| [孙子兵法](https://chinesestudy.org/zh-hans/books/sunzi-bingfa/) | 结合战争语境理解判断条件、行动成本和信息。 |
-| [周易](https://chinesestudy.org/zh-hans/books/zhouyi/) | 从一卦入手，逐步熟悉卦象与文字的关系。 |
-| [宋词三百首](https://chinesestudy.org/zh-hans/books/songci-sanbai/) | 先选一首，辨认意象，再比较同词牌的另一首。 |
-| [诗经](https://chinesestudy.org/zh-hans/books/shijing/) | 标出反复出现的句子，比较它周围变化的字词。 |
-| [千字文](https://chinesestudy.org/zh-hans/books/qianziwen/) | 从一小组短句入手，结合拼音和译文阅读。 |
-| [百家姓](https://chinesestudy.org/zh-hans/books/baijiaxing/) | 先读几个姓，核对读音；源流故事需另查出处。[^surname] |
-| [弟子规](https://chinesestudy.org/zh-hans/books/dizigui/) | 从一小段开始，区分历史礼俗和今天的使用语境。 |
+中英文书架各有 43 部书。按想做的阅读练习选一行，点书名进入目录。[^scope]
 
-## 新增阅读路径
+| 主题 | 书目 | 第一次读时可以试试 |
+| --- | --- | --- |
+| 诗歌与辞赋 | [诗经](https://chinesestudy.org/zh-hans/books/shijing/)、[楚辞](https://chinesestudy.org/zh-hans/books/chuci/)、[唐诗三百首](https://chinesestudy.org/zh-hans/books/tangshi-sanbai/)、[宋词三百首](https://chinesestudy.org/zh-hans/books/songci-sanbai/) | 找一处反复，看看第二次换了哪个字。 |
+| 史事与文章 | [尚书](https://chinesestudy.org/zh-hans/books/shangshu/)、[春秋](https://chinesestudy.org/zh-hans/books/chunqiu/)、[左传](https://chinesestudy.org/zh-hans/books/zuozhuan/)、[国语](https://chinesestudy.org/zh-hans/books/guoyu/)、[战国策](https://chinesestudy.org/zh-hans/books/zhanguoce/)、[古文观止](https://chinesestudy.org/zh-hans/books/guwen-guanzhi/) | 先记下谁在说话，再看他要说服谁。 |
+| 言谈与格言 | [世说新语](https://chinesestudy.org/zh-hans/books/shishuoxinyu/)、[菜根谭](https://chinesestudy.org/zh-hans/books/caigentan/)、[增广贤文](https://chinesestudy.org/zh-hans/books/zengguangxianwen/)、[论语](https://chinesestudy.org/zh-hans/books/lunyu/)、[孟子](https://chinesestudy.org/zh-hans/books/mengzi/)、[传习录](https://chinesestudy.org/zh-hans/books/chuanxilu/) | 选一句答话，试着还原它回应的问题。 |
+| 礼与修养 | [大学](https://chinesestudy.org/zh-hans/books/daxue/)、[中庸](https://chinesestudy.org/zh-hans/books/zhongyong/)、[礼记](https://chinesestudy.org/zh-hans/books/liji/)、[孝经](https://chinesestudy.org/zh-hans/books/xiaojing/) | 挑一条关于言行的要求，看看它针对哪种关系。 |
+| 思想与经典 | [周易](https://chinesestudy.org/zh-hans/books/zhouyi/)、[道德经](https://chinesestudy.org/zh-hans/books/dao-de-jing/)、[庄子](https://chinesestudy.org/zh-hans/books/zhuangzi/)、[淮南子](https://chinesestudy.org/zh-hans/books/huainanzi/)、[韩非子](https://chinesestudy.org/zh-hans/books/hanfeizi/)、[金刚经](https://chinesestudy.org/zh-hans/books/jingangjing/)、[六祖坛经](https://chinesestudy.org/zh-hans/books/liuzu-tanjing/) | 标出一个反复出现的词，比较它在两句里的用法。 |
+| 谋略与兵法 | [孙子兵法](https://chinesestudy.org/zh-hans/books/sunzi-bingfa/)、[鬼谷子](https://chinesestudy.org/zh-hans/books/guiguzi/)、[三十六计](https://chinesestudy.org/zh-hans/books/sanshiliuji/) | 把行动建议和它成立的条件分别写下来。 |
+| 启蒙与诵读 | [三字经](https://chinesestudy.org/zh-hans/books/san-zi-jing/)、[千字文](https://chinesestudy.org/zh-hans/books/qianziwen/)、[百家姓](https://chinesestudy.org/zh-hans/books/baijiaxing/)、[弟子规](https://chinesestudy.org/zh-hans/books/dizigui/) | 先遮住拼音读一行，再核对拿不准的字。 |
+| 山川、茶事与拳论 | [山海经](https://chinesestudy.org/zh-hans/books/shanhaijing/)、[茶经](https://chinesestudy.org/zh-hans/books/chajing/)、[太极经典汇编](https://chinesestudy.org/zh-hans/books/taiji-jingdian/) | 把一段描述画成路线图，或按顺序列出动作。 |
+| 古代医学文献[^medical] | [黄帝内经](https://chinesestudy.org/zh-hans/books/huangdi-neijing/)、[难经](https://chinesestudy.org/zh-hans/books/nanjing/)、[伤寒论](https://chinesestudy.org/zh-hans/books/shanghan-lun/)、[金匮要略](https://chinesestudy.org/zh-hans/books/jinkui-yaolue/)、[神农本草经](https://chinesestudy.org/zh-hans/books/shennong-bencaojing/)、[濒湖脉学](https://chinesestudy.org/zh-hans/books/binhu-maixue/) | 从篇名找一个术语，比较它在上下文中的含义。 |
 
-主站的中英文书库均列有13部书目。诗歌可从《诗经》305篇、《唐诗三百首》306首或《宋词三百首》310篇中选读；论辩和寓言则有《孟子》260个阅读入口、《庄子》33篇入口。不必按书目顺序读，先找一段想读的原文。[^scope]
+## 从一个问题开始
 
 - **读论证：**从[《何必曰利》](https://chinesestudy.org/zh-hans/books/mengzi/01-he-bi-yue-li/)开始，辨认梁惠王的问题与孟子的回应，再看[《孟子》阅读练习（英文）](guides/reading-mencius.md)。
 - **读寓言：**在[《养生主》](https://chinesestudy.org/zh-hans/books/zhuangzi/03-yang-sheng-zhu/)中找到庖丁的故事，把动作、解释和文惠君的领会分别记下。参见[《庄子》阅读练习（英文）](guides/reading-zhuangzi.md)。
@@ -53,6 +49,6 @@
 
 阅读页支持切换拼音与译文、调整字号和行距，以及深色模式。遇到文字或译文问题，可通过页内反馈提交具体位置与说明。
 
-[^scope]: 这些数字统计主站公开目录中的阅读入口，不表示某个校勘本或每段译注已经完整核验。这里的中英文目录页数相同，西语仍为有限试点。音频和编号来源说明仅在部分页面提供。 参见[中文书库](https://chinesestudy.org/zh-hans/)及相应书目目录。
+[^scope]: 按[中文书架](https://chinesestudy.org/zh-hans/)和[英文书架](https://chinesestudy.org/en/)的书目统计。分组方便选读，各书已上线的篇章和译注范围请看目录。
 
-[^surname]: 此处只提供读音练习。姓氏源流叙述需要另查出处，不能据此认定个人家族的世系。参见[原文入口](https://chinesestudy.org/zh-hans/books/baijiaxing/full-text/)。
+[^medical]: [《黄帝内经》](https://chinesestudy.org/zh-hans/books/huangdi-neijing/)等书反映古代医学观念。请作为历史文献阅读，勿据此自行诊断或用药。

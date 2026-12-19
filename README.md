@@ -8,29 +8,23 @@
 
 [PRs welcome](CONTRIBUTING.md) · [Reading guide website](https://chinesestudyorg.github.io/) · [Curated classical Chinese resources](https://github.com/chinesestudyorg/awesome-chinese-classics)
 
-## What you can read
+## Find a text among 43 Chinese classics
 
-The library brings together poetry, philosophy, early education, and strategy. These links open the English reading editions; use the language selector on the website to explore available alternatives.
+Both the English and Chinese shelves list 43 works. Pick a question below, then follow a title to its contents.[^scope]
 
-| Classic | Chinese title | A reason to start here |
+| Interest | Books | A first reading task |
 | --- | --- | --- |
-| [Three Hundred Tang Poems](https://chinesestudy.org/en/books/tangshi-sanbai/) | 唐诗三百首 | Read a complete short poem and follow its images and sound. |
-| [Tao Te Ching / Daodejing](https://chinesestudy.org/en/books/dao-de-jing/) | 道德经 | Explore Dao, naming, and action through compact chapters. |
-| [The Analects](https://chinesestudy.org/en/books/lunyu/) | 论语 | Read conversations about learning, conduct, and relationships. |
-| [Mencius / Mengzi](https://chinesestudy.org/en/books/mengzi/) | 孟子 | Follow a conversation about gain, livelihood, and humane government. |
-| [Zhuangzi](https://chinesestudy.org/en/books/zhuangzi/) | 庄子 | Read a story closely before drawing a philosophical conclusion. |
-| [Three Character Classic](https://chinesestudy.org/en/books/san-zi-jing/) | 三字经 | Explore a traditional introductory text through rhythmic phrases. |
-| [The Art of War](https://chinesestudy.org/en/books/sunzi-bingfa/) | 孙子兵法 | Study strategic reasoning in its original military context. |
-| [I Ching / Book of Changes](https://chinesestudy.org/en/books/zhouyi/) | 周易 | Read a classical text with a distinctive structure and imagery. |
-| [Song Ci collection](https://chinesestudy.org/en/books/songci-sanbai/) | 宋词三百首 | Follow an image through one lyric, then compare another under the same tune label. |
-| [The Classic of Poetry / Shijing](https://chinesestudy.org/en/books/shijing/) | 诗经 | Mark a repeated line and compare the words around it. |
-| [Thousand Character Classic](https://chinesestudy.org/en/books/qianziwen/) | 千字文 | Read a short group of phrases with pronunciation support. |
-| [The Hundred Family Surnames](https://chinesestudy.org/en/books/baijiaxing/) | 百家姓 | Begin with a few surnames and check their pronunciation.[^surname] |
-| [Di Zi Gui](https://chinesestudy.org/en/books/dizigui/) | 弟子规 | Read a short passage with attention to its historical context. |
+| Poetry and song | [The Classic of Poetry](https://chinesestudy.org/en/books/shijing/) · [Songs of Chu](https://chinesestudy.org/en/books/chuci/) · [Three Hundred Tang Poems](https://chinesestudy.org/en/books/tangshi-sanbai/) · [Three Hundred Song Lyrics](https://chinesestudy.org/en/books/songci-sanbai/) | Find a repeated line. Which word changes the second time? |
+| History and prose | [Book of Documents](https://chinesestudy.org/en/books/shangshu/) · [Spring and Autumn Annals](https://chinesestudy.org/en/books/chunqiu/) · [Zuo Tradition](https://chinesestudy.org/en/books/zuozhuan/) · [Guoyu (Discourses of the States)](https://chinesestudy.org/en/books/guoyu/) · [Strategies of the Warring States](https://chinesestudy.org/en/books/zhanguoce/) · [Guwen Guanzhi](https://chinesestudy.org/en/books/guwen-guanzhi/) | Name the speaker and the person they hope to persuade. |
+| Conversation and maxims | [Shishuo Xinyu](https://chinesestudy.org/en/books/shishuoxinyu/) · [Caigentan (Vegetable Root Discourse)](https://chinesestudy.org/en/books/caigentan/) · [Expanded Maxims of Worthies (Zengguang Xianwen)](https://chinesestudy.org/en/books/zengguangxianwen/) · [The Analects (Confucius)](https://chinesestudy.org/en/books/lunyu/) · [Mencius](https://chinesestudy.org/en/books/mengzi/) · [Chuanxilu](https://chinesestudy.org/en/books/chuanxilu/) | Pick a reply and reconstruct the question behind it. |
+| Ritual and learning | [Great Learning](https://chinesestudy.org/en/books/daxue/) · [Doctrine of the Mean](https://chinesestudy.org/en/books/zhongyong/) · [Book of Rites](https://chinesestudy.org/en/books/liji/) · [Classic of Filial Piety](https://chinesestudy.org/en/books/xiaojing/) | Choose a rule of conduct. Which relationship does it address? |
+| Ideas and scriptures | [I Ching (Book of Changes)](https://chinesestudy.org/en/books/zhouyi/) · [Tao Te Ching (Daodejing)](https://chinesestudy.org/en/books/dao-de-jing/) · [Zhuangzi](https://chinesestudy.org/en/books/zhuangzi/) · [Huainanzi](https://chinesestudy.org/en/books/huainanzi/) · [Han Feizi (Han Fei Tzu)](https://chinesestudy.org/en/books/hanfeizi/) · [The Diamond Sutra (Jingangjing)](https://chinesestudy.org/en/books/jingangjing/) · [Platform Sutra](https://chinesestudy.org/en/books/liuzu-tanjing/) | Trace one word across two passages. Does it do the same work in both? |
+| Strategy | [The Art of War (Sun Tzu)](https://chinesestudy.org/en/books/sunzi-bingfa/) · [Guiguzi](https://chinesestudy.org/en/books/guiguzi/) · [The Thirty-Six Stratagems](https://chinesestudy.org/en/books/sanshiliuji/) | Separate a proposed action from the conditions it depends on. |
+| Primers | [Three Character Classic (San Zi Jing)](https://chinesestudy.org/en/books/san-zi-jing/) · [Thousand Character Classic](https://chinesestudy.org/en/books/qianziwen/) · [The Hundred Family Surnames](https://chinesestudy.org/en/books/baijiaxing/) · [Di Zi Gui: Rules for Young Learners](https://chinesestudy.org/en/books/dizigui/) | Read a line with pinyin hidden, then check the sounds you were unsure of. |
+| Landscapes, tea and movement | [Classic of Mountains and Seas](https://chinesestudy.org/en/books/shanhaijing/) · [The Classic of Tea (Chajing)](https://chinesestudy.org/en/books/chajing/) · [Tai Chi Classics](https://chinesestudy.org/en/books/taiji-jingdian/) | Sketch a route or list the movements in order. |
+| Historical medical texts[^medical] | [Huangdi Neijing](https://chinesestudy.org/en/books/huangdi-neijing/) · [Nan Jing](https://chinesestudy.org/en/books/nanjing/) · [Shang Han Lun](https://chinesestudy.org/en/books/shanghan-lun/) · [Jinkui Yaolue](https://chinesestudy.org/en/books/jinkui-yaolue/) · [Shennong Ben Cao Jing](https://chinesestudy.org/en/books/shennong-bencaojing/) · [Binhu Maixue](https://chinesestudy.org/en/books/binhu-maixue/) | Pick a term from a heading and see how the passage uses it. |
 
-## New reading paths
-
-The ChineseStudy library has 13 book directories in both Chinese and English. Poetry readers can choose among 305 Classic of Poetry entries, 306 Tang poems, and 310 Song ci entries; readers interested in arguments or stories can browse 260 Mencius pages and 33 Zhuangzi chapter entrances. Start with one passage and use the guide that fits your question.[^scope]
+## Start with a question
 
 - **Follow an argument:** begin with [Why Speak of Gain?](https://chinesestudy.org/en/books/mengzi/01-he-bi-yue-li/) and ask how Mencius changes the king’s question. Continue with the [Mencius reading guide](guides/reading-mencius.md).
 - **Read a story:** open [Nurturing Life](https://chinesestudy.org/en/books/zhuangzi/03-yang-sheng-zhu/), find Cook Ding’s account, and distinguish what he does from what the ruler learns. Use the [Zhuangzi reading guide](guides/reading-zhuangzi.md) for a focused exercise.
@@ -79,6 +73,6 @@ This is the public introduction and reading-guide repository for ChineseStudy. T
 
 See [About ChineseStudy](https://chinesestudy.org/en/about/) for more about the project. To suggest a reading guide or report a problem, follow the [contribution guide](CONTRIBUTING.md).
 
-[^scope]: The figures count reading-page links in the public ChineseStudy directories, not independently verified completeness of a critical edition or every translation. Chinese and English have matching directory counts here; Spanish coverage remains limited. Audio and numbered source notes are available on selected pages. See the [English book shelf](https://chinesestudy.org/en/) and each linked directory.
+[^scope]: The count follows the [English](https://chinesestudy.org/en/) and [Chinese](https://chinesestudy.org/zh-hans/) shelves. The groups are reading suggestions. Check each directory for the available chapters and notes.
 
-[^surname]: This is a pronunciation exercise. Surname-origin accounts need separate evidence and do not establish an individual family’s lineage. See the [reading page](https://chinesestudy.org/en/books/baijiaxing/full-text/).
+[^medical]: Works such as the [Huangdi Neijing](https://chinesestudy.org/en/books/huangdi-neijing/) document historical medical ideas. Do not use these texts for self-diagnosis or treatment.
