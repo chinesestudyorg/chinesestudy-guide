@@ -8,21 +8,26 @@
 
 也可以先看[经典阅读导读](https://chinesestudyorg.github.io/zh/)，或参考[精选原典与字词工具](https://github.com/chinesestudyorg/awesome-chinese-classics/blob/main/README.zh-CN.md)；[一周阅读练习](guides/one-week-reading-plan.md)提供每天可以完成的小任务。
 
-## 按兴趣查找 43 部典籍
+## 按兴趣查找 48 部典籍
 
-中英文书架各有 43 部书。按想做的阅读练习选一行，点书名进入目录。[^scope]
+中英文书架各有 48 部书。按想做的阅读练习选一行，点书名进入目录。[^scope]
 
 | 主题 | 书目 | 第一次读时可以试试 |
 | --- | --- | --- |
 | 诗歌与辞赋 | [诗经](https://chinesestudy.org/zh-hans/books/shijing/)、[楚辞](https://chinesestudy.org/zh-hans/books/chuci/)、[唐诗三百首](https://chinesestudy.org/zh-hans/books/tangshi-sanbai/)、[宋词三百首](https://chinesestudy.org/zh-hans/books/songci-sanbai/) | 找一处反复，看看第二次换了哪个字。 |
 | 史事与文章 | [尚书](https://chinesestudy.org/zh-hans/books/shangshu/)、[春秋](https://chinesestudy.org/zh-hans/books/chunqiu/)、[左传](https://chinesestudy.org/zh-hans/books/zuozhuan/)、[国语](https://chinesestudy.org/zh-hans/books/guoyu/)、[战国策](https://chinesestudy.org/zh-hans/books/zhanguoce/)、[古文观止](https://chinesestudy.org/zh-hans/books/guwen-guanzhi/) | 先记下谁在说话，再看他要说服谁。 |
 | 言谈与格言 | [世说新语](https://chinesestudy.org/zh-hans/books/shishuoxinyu/)、[菜根谭](https://chinesestudy.org/zh-hans/books/caigentan/)、[增广贤文](https://chinesestudy.org/zh-hans/books/zengguangxianwen/)、[论语](https://chinesestudy.org/zh-hans/books/lunyu/)、[孟子](https://chinesestudy.org/zh-hans/books/mengzi/)、[传习录](https://chinesestudy.org/zh-hans/books/chuanxilu/) | 选一句答话，试着还原它回应的问题。 |
-| 礼与修养 | [大学](https://chinesestudy.org/zh-hans/books/daxue/)、[中庸](https://chinesestudy.org/zh-hans/books/zhongyong/)、[礼记](https://chinesestudy.org/zh-hans/books/liji/)、[孝经](https://chinesestudy.org/zh-hans/books/xiaojing/) | 挑一条关于言行的要求，看看它针对哪种关系。 |
-| 思想与经典 | [周易](https://chinesestudy.org/zh-hans/books/zhouyi/)、[道德经](https://chinesestudy.org/zh-hans/books/dao-de-jing/)、[庄子](https://chinesestudy.org/zh-hans/books/zhuangzi/)、[淮南子](https://chinesestudy.org/zh-hans/books/huainanzi/)、[韩非子](https://chinesestudy.org/zh-hans/books/hanfeizi/)、[金刚经](https://chinesestudy.org/zh-hans/books/jingangjing/)、[六祖坛经](https://chinesestudy.org/zh-hans/books/liuzu-tanjing/) | 标出一个反复出现的词，比较它在两句里的用法。 |
+| 礼与修养 | [大学](https://chinesestudy.org/zh-hans/books/daxue/)、[中庸](https://chinesestudy.org/zh-hans/books/zhongyong/)、[礼记](https://chinesestudy.org/zh-hans/books/liji/)、[孝经](https://chinesestudy.org/zh-hans/books/xiaojing/)、[颜氏家训](https://chinesestudy.org/zh-hans/books/yanshi-jiaxun/) | 挑一条关于言行的要求，看看它针对哪种关系。 |
+| 思想与经典 | [周易](https://chinesestudy.org/zh-hans/books/zhouyi/)、[道德经](https://chinesestudy.org/zh-hans/books/dao-de-jing/)、[庄子](https://chinesestudy.org/zh-hans/books/zhuangzi/)、[列子](https://chinesestudy.org/zh-hans/books/liezi/)、[淮南子](https://chinesestudy.org/zh-hans/books/huainanzi/)、[韩非子](https://chinesestudy.org/zh-hans/books/hanfeizi/)、[荀子](https://chinesestudy.org/zh-hans/books/xunzi/)、[金刚经](https://chinesestudy.org/zh-hans/books/jingangjing/)、[六祖坛经](https://chinesestudy.org/zh-hans/books/liuzu-tanjing/) | 标出一个反复出现的词，比较它在两句里的用法。 |
 | 谋略与兵法 | [孙子兵法](https://chinesestudy.org/zh-hans/books/sunzi-bingfa/)、[鬼谷子](https://chinesestudy.org/zh-hans/books/guiguzi/)、[三十六计](https://chinesestudy.org/zh-hans/books/sanshiliuji/) | 把行动建议和它成立的条件分别写下来。 |
 | 启蒙与诵读 | [三字经](https://chinesestudy.org/zh-hans/books/san-zi-jing/)、[千字文](https://chinesestudy.org/zh-hans/books/qianziwen/)、[百家姓](https://chinesestudy.org/zh-hans/books/baijiaxing/)、[弟子规](https://chinesestudy.org/zh-hans/books/dizigui/) | 先遮住拼音读一行，再核对拿不准的字。 |
 | 山川、茶事与拳论 | [山海经](https://chinesestudy.org/zh-hans/books/shanhaijing/)、[茶经](https://chinesestudy.org/zh-hans/books/chajing/)、[太极经典汇编](https://chinesestudy.org/zh-hans/books/taiji-jingdian/) | 把一段描述画成路线图，或按顺序列出动作。 |
 | 古代医学文献[^medical] | [黄帝内经](https://chinesestudy.org/zh-hans/books/huangdi-neijing/)、[难经](https://chinesestudy.org/zh-hans/books/nanjing/)、[伤寒论](https://chinesestudy.org/zh-hans/books/shanghan-lun/)、[金匮要略](https://chinesestudy.org/zh-hans/books/jinkui-yaolue/)、[神农本草经](https://chinesestudy.org/zh-hans/books/shennong-bencaojing/)、[濒湖脉学](https://chinesestudy.org/zh-hans/books/binhu-maixue/) | 从篇名找一个术语，比较它在上下文中的含义。 |
+| 工艺与饮食 | [天工开物](https://chinesestudy.org/zh-hans/books/tiangong-kaiwu/)、[随园食单](https://chinesestudy.org/zh-hans/books/suiyuan-shidan/) | 从《舟车》或《饭粥单》挑一段，圈出表示动作的字。 |
+
+## 查一个字，回到原句
+
+读到“有朋自远方来，不亦乐乎”时，先猜“乐”的读音。打开[“乐”字条目](https://chinesestudy.org/zh-hans/dict/乐/)，再从例句下的《论语·学而》回到原文。想对照不同语言的释义，可以用[中文](https://chinesestudy.org/zh-hans/dict/) · [English](https://chinesestudy.org/en/dict/) · [Español](https://chinesestudy.org/es/dict/)。
 
 ## 从一个问题开始
 
